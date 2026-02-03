@@ -1,11 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header>
+      <div class="input-container">
+        <input type="text" id="city-input" placeholder="Enter location..." />
+        <button id="search">Search</button>
+      </div>
+    </header>
+    <main>
+      <div class="weather-container">
+        <div class="temperature" id="temp">-- °C</div>
+        <div class="location-data">
+          <div class="location" id="city-name">Search a city</div>
+          <span class="time" id="local-time"></span>
+          <span class="day" id="local-day"></span>
+          <span class="date" id="local-date"></span>
+        </div>
+        <div class="weather-status">
+          <div class="icon">
+            <img id="weather-icon" src="" alt="" />
+          </div>
+          <div class="condition" id="condition-text">Status</div>
+        </div>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
 </html>
