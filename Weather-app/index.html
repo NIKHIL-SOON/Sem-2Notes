@@ -1,35 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weather App</title>
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
-    <header>
-      <div class="input-container">
-        <input type="text" id="city-input" placeholder="Enter location..." />
-        <button id="search">Search</button>
-      </div>
-    </header>
-    <main>
-      <div class="weather-container">
-        <div class="temperature" id="temp">-- °C</div>
-        <div class="location-data">
-          <div class="location" id="city-name">Search a city</div>
-          <span class="time" id="local-time"></span>
-          <span class="day" id="local-day"></span>
-          <span class="date" id="local-date"></span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Aura</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for the modern look -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Main Weather View -->
+        <div id="main-view" class="view active">
+            <header class="app-header">
+                <button id="menu-btn" class="icon-btn"><i data-lucide="menu"></i></button>
+                <div class="location-header">
+                    <h2 id="display-city">San Diego, USA</h2>
+                    <p id="display-date">Today, 22:07</p>
+                </div>
+                <button id="add-city-btn" class="icon-btn"><i data-lucide="plus"></i></button>
+            </header>
+
+            <div class="search-bar">
+                <input type="text" id="city-input" placeholder="Search city...">
+                <button id="search-btn"><i data-lucide="search"></i></button>
+            </div>
+
+            <main class="weather-hero">
+                <div class="main-condition">
+                    <img id="main-icon" src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="weather icon">
+                    <h1 id="main-temp">25°</h1>
+                    <p id="main-status">Stormy</p>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <i data-lucide="wind"></i>
+                        <div class="metric-info">
+                            <span>Wind</span>
+                            <strong id="wind-val">12.4 km/h</strong>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <i data-lucide="sun"></i>
+                        <div class="metric-info">
+                            <span>Index UV</span>
+                            <strong id="uv-val">0</strong>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <i data-lucide="thermometer"></i>
+                        <div class="metric-info">
+                            <span>Feels Like</span>
+                            <strong id="feels-val">25°</strong>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <i data-lucide="droplets"></i>
+                        <div class="metric-info">
+                            <span>Humidity</span>
+                            <strong id="humidity-val">75%</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="forecast-preview">
+                    <p>Next 24 Hours</p>
+                    <div class="timeline" id="hourly-timeline">
+                        <!-- Hourly data injected here -->
+                    </div>
+                </div>
+            </main>
         </div>
-        <div class="weather-status">
-          <div class="icon">
-            <img id="weather-icon" src="" alt="" />
-          </div>
-          <div class="condition" id="condition-text">Status</div>
+
+        <!-- Manage Cities View (Simplified version of the second screen) -->
+        <div id="manage-view" class="view">
+            <header class="app-header">
+                <button id="back-btn" class="icon-btn"><i data-lucide="chevron-left"></i></button>
+                <h2>Manage cities</h2>
+            </header>
+            <div class="city-list" id="city-list">
+                <!-- Saved cities injected here -->
+            </div>
+            <button class="fab"><i data-lucide="plus"></i></button>
         </div>
-      </div>
-    </main>
-    <script src="./script.js"></script>
-  </body>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
 </html>

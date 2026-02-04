@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+}
+.final{
+   display: flex;
+   
+   padding: 20px;
+  
+}
+.Part2{
+    margin: 20px;
+    padding: 30px;
+    border-radius: 25px;
+    height:35vh ;
+    width: 20vw;
+    background-color: rgb(221, 222, 224);
+    
+}
+.GrandParent{
+    background-color: pink;
+    height:30vh ;
+    width: 75vw;
+    border-radius: 25px;
+    margin: 20px;
+    padding-top: 30px;
+    text-align: center;
+  
+}
+.Parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cornflowerblue;
+    height:20vh ;
+    width: 70vw;
+    border-radius: 25px;
+    margin: 20px;
+
+    margin-top: px;
+    padding: 20px;
+
+}
+button{
+    background-color: green;
+    width:80px;  /* Set a specific width */
+    height: 40px;
+    border-radius: 25px;
+    color: rgb(202, 198, 198);
+    margin-left: 10px;
+}
+button:hover {
+  transform: scale(1.2); /* Makes the button 20% larger on hover */
+}
+.spn{
+    position: fixed;
+}
+.Output{
+margin-top: 10px;
+height:20vh ;
+width: 20vw;
+overflow-y: auto; /* Adds vertical scrollbar only when needed */
+overflow-x: hidden; 
+
+}
+#btn{
+    position: relative;
+    left: 20vh;
+    height: 35px;;
+}

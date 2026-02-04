@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Event Flow Playground</h1>
+   <p> demostrating Capturing ,bubbling and Propagation control</p>
+<div class="final">
+   <div class="GrandParent">
+     <span style="font-weight: bold;">GrandParent</span>
+    <div class="Parent">
+        <span style="font-weight: bold;">Parent</span>
+        <div class="child">
+            <button>Click Me</button>
+        </div>
+    </div>
+
+    
+   </div>
+   <div class="Part2">
+    <span style="font-weight: bold;" class="spn">Event Log</span>
+    <button id="btn">Clear</button>
+    <div class="Output">
+
+    </div>
+
+   </div>
+
+</div>
+    
+   <script src="Script.js"> 
+
+   </script>
+</body>
+</html>
