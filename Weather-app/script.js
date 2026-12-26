@@ -1,4 +1,5 @@
-const API_KEY = "6ffc6c6c42f1468ea6f62540262901"; // Insert your WeatherAPI.com key here
+// Do not commit API keys. Regenerate this key in the WeatherAPI dashboard and keep it out of source control.
+const API_KEY = "PASTE_YOUR_WEATHERAPI_KEY_HERE"; // Insert your WeatherAPI.com key here
 
 let currentCity = "London";
 
